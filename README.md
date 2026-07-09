@@ -6,4 +6,4 @@ Hardware:
 - Node MCU
 - WS2812 adresable LED Panel
 
-Work is still in progress. Before refactor.
+Work in progress. 
