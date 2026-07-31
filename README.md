@@ -8,4 +8,4 @@ Hardware:
 
 Work in progress. 
 
-<img width="634" height="841" alt="busroll drawio" src="https://github.com/user-attachments/assets/e15c3a1a-5f5c-491b-ae32-112a925b2929" />
+<img width="635" height="841" alt="busroll drawio(1)" src="https://github.com/user-attachments/assets/e9ac1067-41cd-43bd-bb35-d5b3eca67613" />
